@@ -1,0 +1,857 @@
+{
+  "GameInfo": {
+    "GameCode": 1112556869,
+    "GameName": "Pokemon Emerald (U)",
+    "GameNumber": 2,
+    "Language": "English",
+    "VersionColor": "Emerald",
+    "VersionGroup": 1,
+    "VersionName": "Pok\u00e9mon Emerald"
+  },
+  "Addresses": {
+    "gameStatsOffset": "1768",
+    "gBattleScriptingBattler": "20244CB",
+    "gBattleTerrain": "2022FED",
+    "sEvoStructPtr": "203A2E4",
+    "gHitMarker": "2024290",
+    "BattleIntroDrawPartySummaryScreens": "803B735",
+    "gBattleMoves": "8380000",
+    "gSpecialVar_Result": "2036D0C",
+    "gMoveResultFlags": "202428C",
+    "gPaydayMoney": "202435E",
+    "sSpecialFlags": "2036D18",
+    "gBattlerAttacker": "202421C",
+    "gTrainerBattleOpponent_B": "2038328",
+    "Task_EvolutionScene": "815C289",
+    "badgeOffset": "1548",
+    "gLevelUpLearnsets": "83B99CC",
+    "gBattleStructPtr": "20244E0",
+    "gBattlerTarget": "202421D",
+    "BattleScript_FocusPunchSetUp": "83039BD",
+    "gWishFutureKnock": "2024410",
+    "gBattleResults": "3004C40",
+    "sBattleBuffersTransferData": "2022D10",
+    "Task_HandleConfirmStarterInput_NatDex_113": "8153254",
+    "bagPocket_KeyItems_Size": "1E",
+    "gMapHeader": "2036A34",
+    "gDisableStructs_NatDex_113": "20242DC",
+    "gStatuses3_NatDex_113": "20242CC",
+    "gMoveToLearn": "2024526",
+    "sSaveDialogDelay": "2036D3C",
+    "gBattleOutcome": "202436A",
+    "gWishFutureKnock_NatDex_113": "2024410",
+    "BattleScript_MoveUsedIsInLove": "8303B0B",
+    "gBattleWeather": "202440C",
+    "bagPocket_Berries_offset": "8F8",
+    "gameVarsOffset": "1568",
+    "gTrainers": "8362908",
+    "BattleScript_LearnMoveLoop": "830311B",
+    "BattleScript_RanAwayUsingMonAbility": "830302B",
+    "gTrainerClassNames_NatDex_113": "835B65C",
+    "gPlayerPartyCount": "202452D",
+    "gSideTimers": "20242A4",
+    "BattleScript_LearnMoveReturn": "830316D",
+    "gTasks": "3004D30",
+    "BattleScript_MoveUsedIsFrozen": "8303A28",
+    "gTrainerClassNames": "835B65C",
+    "bagPocket_Items_Size": "78",
+    "gLevelUpLearnsets_NatDex_113": "83B99CC",
+    "BattleScript_SnatchedMove": "830396A",
+    "gBattleTypeFlags": "2022FE8",
+    "bagPocket_KeyItems_offset": "740",
+    "BattleScript_MoveUsedIsConfusedNoMore": "8303AE4",
+    "gLockedMoves_NatDex_113": "2024278",
+    "bagPocket_TmHm_offset": "7F8",
+    "bagPocket_Items_offset": "560",
+    "gBattleMons": "2024080",
+    "BattleScript_MoveUsedIsConfused2": "8303AAA",
+    "ReturnFromBattleToOverworld": "803EF55",
+    "gSideTimers_NatDex_113": "20242A4",
+    "bagPocket_Berries_Size": "2E",
+    "gBattleTextBuff1": "2022F58",
+    "gSaveBlock2ptr": "3004CC0",
+    "HandleTurnActionSelectionState": "803C729",
+    "gameFlagsOffset": "143C",
+    "gSideStatuses": "202429E",
+    "gPaydayMoney_NatDex_113": "202435E",
+    "FriendshipRequiredToEvo": "80816B2",
+    "BattleScript_MoveUsedUnfroze": "8303A35",
+    "gStatuses3": "20242CC",
+    "gActionsByTurnOrder": "2024076",
+    "BattleScript_MoveUsedUnfroze2": "8303A3A",
+    "Task_HandleConfirmStarterInput": "8153254",
+    "gTrainerBattleOpponent_A": "2038326",
+    "gTrainers_NatDex_113": "8362908",
+    "gExperienceTables": "8387C9C",
+    "gCurrentTurnActionNumber": "202407E",
+    "gMultiUsePlayerCursor": "3004CA4",
+    "BattleIntroOpponentSendsOutMonAnimation": "803BAC9",
+    "gameRegItemOffset": "496",
+    "sStartMenuWindowId": "203C4F4",
+    "BattleScript_MoveUsedWokeUp": "83039DE",
+    "gBaseStats": "838893C",
+    "BattleScript_MoveUsedIsFrozen2": "8303A2B",
+    "BattleScript_MoveUsedIsConfused": "8303AA1",
+    "EncryptionKeyOffset": "178",
+    "gBattleControllerExecFlags": "2024064",
+    "gBattleCommunication": "2024362",
+    "gBattleMainFunc": "3004C34",
+    "gBattlerPartyIndexes": "202406A",
+    "BattleScript_MoveUsedIsFrozen3": "8303A2D",
+    "sBattlerAbilities": "203A308",
+    "gBattlersCount": "2024068",
+    "gSideStatuses_NatDex_113": "202429E",
+    "bagPocket_Balls_Size": "10",
+    "estats": "2024788",
+    "gDisableStructs": "20242DC",
+    "BattleScript_MoveUsedIsInLove2": "8303B14",
+    "gLockedMoves": "2024278",
+    "sMonSummaryScreen": "203C684",
+    "bagPocket_TmHm_Size": "40",
+    "gTakenDmg": "2024208",
+    "gBattlescriptCurrInstr": "2024224",
+    "bagPocket_Balls_offset": "7B8",
+    "gSaveBlock1ptr": "3004CBC",
+    "gSpecialVar_ItemId": "203C5E4",
+    "pstats": "2024530",
+    "sTMHMMoves": "86A1DC4",
+    "gSpeciesNames": "835B9B6",
+    "gRevealedAbilities": "203A298"
+  },
+  "AbilityAddresses": {
+    "MonMadeMoveUseless": {
+      "address": "8303FAF",
+      "abilityIds": [
+        10,
+        11
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "ColorChangeActivates": {
+      "address": "830410B",
+      "abilityIds": [
+        16
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "FlashFireBoost": {
+      "address": "8304000",
+      "abilityIds": [
+        18
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "AbsorbUpdateHp": {
+      "address": "8300B52",
+      "abilityIds": [
+        64
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "MoveEffectSleep": {
+      "address": "8303B57",
+      "abilityIds": [
+        27
+      ],
+      "sourceTrigger": "STATUS_INFLICT"
+    },
+    "CantMakeAsleep": {
+      "address": "8300AE2",
+      "abilityIds": [
+        15,
+        72
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "PerishSongNotAffected": {
+      "address": "8301B7A",
+      "abilityIds": [
+        43
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MoveHPDrain": {
+      "address": "8303F8A",
+      "abilityIds": [
+        10,
+        11
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "SandstreamActivates": {
+      "address": "8303CF0",
+      "abilityIds": [
+        45
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "PrintAbilityMadeIneffective": {
+      "address": "8302675",
+      "abilityIds": [
+        15,
+        72
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "BRNPrevention": {
+      "address": "830403C",
+      "abilityIds": [
+        28,
+        41
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "MoveUsedLoafingAround": {
+      "address": "83041A8",
+      "abilityIds": [
+        54
+      ],
+      "sourceTrigger": "REVERSE_ATTACKER"
+    },
+    "TraceActivates": {
+      "address": "8303C71",
+      "abilityIds": [
+        36
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MoveEffectBurn": {
+      "address": "8303B82",
+      "abilityIds": [
+        28,
+        49
+      ],
+      "sourceTrigger": "STATUS_INFLICT"
+    },
+    "AbilityPreventsPhasingOut": {
+      "address": "8304013",
+      "abilityIds": [
+        21
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "CuteCharmActivates": {
+      "address": "8304156",
+      "abilityIds": [
+        56
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "RainDishActivates": {
+      "address": "8303C97",
+      "abilityIds": [
+        44
+      ],
+      "sourceTrigger": "REVERSE_ATTACKER"
+    },
+    "IntimidateFail": {
+      "address": "8303F27",
+      "abilityIds": [
+        22
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "AbilityNoStatLoss": {
+      "address": "8304023",
+      "abilityIds": [
+        29,
+        73
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "IntimidateFailReverse": {
+      "address": "8303F27",
+      "abilityIds": [
+        29,
+        52,
+        73
+      ],
+      "sourceTrigger": "REVERSE_BATTLER"
+    },
+    "DrizzleActivates": {
+      "address": "8303C26",
+      "abilityIds": [
+        2
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "SoundproofProtected": {
+      "address": "83040D1",
+      "abilityIds": [
+        43
+      ],
+      "sourceTrigger": "BATTLE_TARGET",
+      "scope": "self"
+    },
+    "FlinchPrevention": {
+      "address": "83040B1",
+      "abilityIds": [
+        39
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "RoughSkinActivates": {
+      "address": "8304117",
+      "abilityIds": [
+        24
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "MoveEffectPoison": {
+      "address": "8303B73",
+      "abilityIds": [
+        27,
+        28,
+        38
+      ],
+      "sourceTrigger": "STATUS_INFLICT"
+    },
+    "OwnTempoPrevents": {
+      "address": "83040C1",
+      "abilityIds": [
+        20
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "LeechSeedTurnPrintAndUpdateHp": {
+      "address": "8303295",
+      "abilityIds": [
+        64
+      ],
+      "sourceTrigger": "BATTLE_TARGET",
+      "scope": "other"
+    },
+    "ShedSkinActivates": {
+      "address": "8303DD8",
+      "abilityIds": [
+        61
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "DroughtActivates": {
+      "address": "8303F3A",
+      "abilityIds": [
+        70
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "SturdyPreventsOHKO": {
+      "address": "8303F69",
+      "abilityIds": [
+        5
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "StickyHoldActivates": {
+      "address": "83040FB",
+      "abilityIds": [
+        60
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "PRLZPrevention": {
+      "address": "8304062",
+      "abilityIds": [
+        7,
+        28
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "TookAttack": {
+      "address": "8303F53",
+      "abilityIds": [
+        31
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "PSNPrevention": {
+      "address": "8304088",
+      "abilityIds": [
+        17,
+        28
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "AbilityNoSpecificStatLoss": {
+      "address": "83040E3",
+      "abilityIds": [
+        51,
+        52
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "IntimidateActivationAnimLoop": {
+      "address": "8303E37",
+      "abilityIds": [
+        22
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "SpeedBoostActivates": {
+      "address": "8303C5E",
+      "abilityIds": [
+        3
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "EffectHealBell": {
+      "address": "830177E",
+      "abilityIds": [
+        43
+      ],
+      "sourceTrigger": "BATTLE_TARGET",
+      "scope": "self"
+    },
+    "MoveEffectParalysis": {
+      "address": "8303BA0",
+      "abilityIds": [
+        9,
+        27,
+        28
+      ],
+      "sourceTrigger": "STATUS_INFLICT"
+    },
+    "DampStopsExplosion": {
+      "address": "8303F79",
+      "abilityIds": [
+        6
+      ],
+      "sourceTrigger": "BATTLE_TARGET",
+      "scope": "both"
+    },
+    "RestCantSleep": {
+      "address": "8301032",
+      "abilityIds": [
+        15,
+        72
+      ],
+      "sourceTrigger": "REVERSE_ATTACKER"
+    },
+    "ObliviousPreventsAttraction": {
+      "address": "83040A1",
+      "abilityIds": [
+        12
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "MaxDex_AbilityHurtActivates_BATTLER": {
+      "address": "8303CB0",
+      "abilityIds": [
+        94
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_AbsorbStatBoost_ATTACKER": {
+      "address": "8303FC7",
+      "abilityIds": [
+        78,
+        114,
+        157,
+        272,
+        273
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "MaxDex_AbsorbStatBoost_BATTLER": {
+      "address": "8303FC7",
+      "abilityIds": [
+        78,
+        114,
+        157,
+        272,
+        273
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_AngerPointBoost_BATTLER": {
+      "address": "8304137",
+      "abilityIds": [
+        83,
+        154,
+        155
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_AngerShellActivates_BATTLER": {
+      "address": "830684A",
+      "abilityIds": [
+        270
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_AnticipationActivates_BATTLER": {
+      "address": "8303D7D",
+      "abilityIds": [
+        107
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_BadDreamsActivates_ATTACKER": {
+      "address": "8303CD0",
+      "abilityIds": [
+        123
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "MaxDex_ChargedUpByAbility_BATTLER": {
+      "address": "8306913",
+      "abilityIds": [
+        276,
+        279
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_CostarActivates_BATTLER": {
+      "address": "8306832",
+      "abilityIds": [
+        293
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_CottonDownActivates_BATTLER": {
+      "address": "830511F",
+      "abilityIds": [
+        237
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_CuriousMedicineActivates_BATTLER": {
+      "address": "83061C6",
+      "abilityIds": [
+        260
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_CursedBodyActivates_BATTLER": {
+      "address": "830506E",
+      "abilityIds": [
+        130
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_DeltaStreamActivates_BATTLER": {
+      "address": "8305803",
+      "abilityIds": [
+        191
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_DesolateLandActivates_BATTLER": {
+      "address": "83057F7",
+      "abilityIds": [
+        190
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_DownloadActivates_BATTLER": {
+      "address": "8303D22",
+      "abilityIds": [
+        88,
+        233,
+        234,
+        300,
+        301,
+        302,
+        303
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_DroughtActivates_BATTLER": {
+      "address": "8303F3A",
+      "abilityIds": [
+        287
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_FriskActivates_BATTLER": {
+      "address": "8303D95",
+      "abilityIds": [
+        119
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_GooeyActivatesOnAttacker_BATTLER": {
+      "address": "83057B7",
+      "abilityIds": [
+        183,
+        220
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_HospitalityActivates_ATTACKER": {
+      "address": "830681C",
+      "abilityIds": [
+        298
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "MaxDex_IllusionOff_BATTLER": {
+      "address": "83051EB",
+      "abilityIds": [
+        149
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_ImposterActivates_BATTLER": {
+      "address": "8303C80",
+      "abilityIds": [
+        150
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_MimicryActivates_ATTACKER": {
+      "address": "83061EA",
+      "abilityIds": [
+        249
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "MaxDex_MimicryActivates_BATTLER": {
+      "address": "83061EA",
+      "abilityIds": [
+        249
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_MoveHPDrain_ATTACKER": {
+      "address": "8303F8A",
+      "abilityIds": [
+        87,
+        296
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "MaxDex_MoveHPDrain_BATTLER": {
+      "address": "8303F8A",
+      "abilityIds": [
+        87,
+        296
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_MummyActivates_BATTLER": {
+      "address": "830507A",
+      "abilityIds": [
+        152,
+        267
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_NeutralizingGasActivates_BATTLER": {
+      "address": "83061DE",
+      "abilityIds": [
+        255
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_ParadoxBoostActivates_BATTLER": {
+      "address": "830683E",
+      "abilityIds": [
+        280,
+        281
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_PerishBodyActivates_BATTLER": {
+      "address": "83061D2",
+      "abilityIds": [
+        252
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_PickpocketActivates_BATTLER": {
+      "address": "8305086",
+      "abilityIds": [
+        124
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_PowerConstructFormSwitchIn_BATTLER": {
+      "address": "830644F",
+      "abilityIds": [
+        211
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_PrimordialSeaActivates_BATTLER": {
+      "address": "83057EB",
+      "abilityIds": [
+        189
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_RainDishActivates_BATTLER": {
+      "address": "8303C97",
+      "abilityIds": [
+        87,
+        115
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_ReceiverActivates_BATTLER": {
+      "address": "83064B7",
+      "abilityIds": [
+        253
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_RoughSkinActivates_ATTACKER": {
+      "address": "8304117",
+      "abilityIds": [
+        106,
+        160
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "MaxDex_RoughSkinActivates_BATTLER": {
+      "address": "8304117",
+      "abilityIds": [
+        106,
+        160
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_SandstreamActivates_BATTLER": {
+      "address": "8303CF0",
+      "abilityIds": [
+        244
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_SchoolingFormSwitchIn_BATTLER": {
+      "address": "83063FF",
+      "abilityIds": [
+        208
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_ScreenCleanerActivates_BATTLER": {
+      "address": "83061C0",
+      "abilityIds": [
+        250
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_ShedSkinActivates_BATTLER": {
+      "address": "8303DD8",
+      "abilityIds": [
+        93
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_ShieldsDownFormSwitchIn_BATTLER": {
+      "address": "8306427",
+      "abilityIds": [
+        197
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_SlowStartActivates_BATTLER": {
+      "address": "8303D71",
+      "abilityIds": [
+        112
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_SlowStartEnds_BATTLER": {
+      "address": "8303D65",
+      "abilityIds": [
+        112
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_SnowWarningActivates_BATTLER": {
+      "address": "8303D09",
+      "abilityIds": [
+        117
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_StaminaBoost_ATTACKER": {
+      "address": "8306477",
+      "abilityIds": [
+        242
+      ],
+      "sourceTrigger": "ATTACKER"
+    },
+    "MaxDex_StaminaBoost_BATTLER": {
+      "address": "8306477",
+      "abilityIds": [
+        192,
+        195,
+        201,
+        269
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_SupersweetSyrupActivates_BATTLER": {
+      "address": "83067A5",
+      "abilityIds": [
+        305
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_SurgeActivates_BATTLER": {
+      "address": "83063B7",
+      "abilityIds": [
+        225,
+        226,
+        227,
+        228,
+        288
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_SurgeActivatesFromHit_BATTLER": {
+      "address": "8306905",
+      "abilityIds": [
+        268
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_TeraShiftForm_BATTLER": {
+      "address": "830515F",
+      "abilityIds": [
+        306
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_TeraformZeroActivates_BATTLER": {
+      "address": "8306794",
+      "abilityIds": [
+        308
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_ToxicDebrisActivates_BATTLER": {
+      "address": "830691F",
+      "abilityIds": [
+        294
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_UnnerveActivates_BATTLER": {
+      "address": "8303D59",
+      "abilityIds": [
+        127,
+        265,
+        266
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_WeakArmorActivates_BATTLER": {
+      "address": "830501A",
+      "abilityIds": [
+        133
+      ],
+      "sourceTrigger": "BATTLER"
+    },
+    "MaxDex_ZeroToHeroForm_BATTLER": {
+      "address": "8305173",
+      "abilityIds": [
+        277
+      ],
+      "sourceTrigger": "BATTLER"
+    }
+  }
+}
